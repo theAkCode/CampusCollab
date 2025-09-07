@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Students & Skills</title>
+  <style>
+    .back{
+        display: inline-block;
+        margin-top: 5px;
+        padding:2px;
+        text-decoration: none;
+        color:inherit;
+        border: 2px solid black;
+    }
+  </style>
+</head>
+<body>
+  <h1>Students</h1>
+  <table border="1" cellpadding="5">
+    <tr>
+      <% if (students[0] && students[0].usn) { %>
+        <% Object.keys(students[0]).forEach(key => { %>
+          <th><%= key %></th>
+        <% }) %>
+      <% } %>
+    </tr>
+    <% students.forEach(student => { %>
+      <tr>
+        <% Object.values(student).forEach(val => { %>
+          <td><%= val %></td>
+        <% }) %>
+      </tr>
+    <% }) %>
+  </table>
+  <a class="back" href="/">Back Home</a>
+</body>
+</html>

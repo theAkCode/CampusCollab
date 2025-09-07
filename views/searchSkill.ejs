@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Search Students by Skill</title>
+  <style>
+    .back{
+        display: inline-block;
+        margin-top: 5px;
+        padding:2px;
+        text-decoration: none;
+        color:inherit;
+        border: 2px solid black;
+    }
+  </style>
+</head>
+<body>
+  <h1>Search Students by Skill</h1>
+  <form action="/search-skill" method="POST">
+    Skill: <input type="text" name="skill" required>
+    <button type="submit">Search</button>
+  </form>
+  <a class="back" href="/">Back Home</a>
+</body>
+</html>
